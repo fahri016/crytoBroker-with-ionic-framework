@@ -3,5 +3,9 @@
   "integrations": {
     "capacitor": {}
   },
-  "type": "vue-vite"
+  "type": "vue-vite",
+  "devapp":{
+    "port": 8100
+  },
+  "proxies": false
 }
